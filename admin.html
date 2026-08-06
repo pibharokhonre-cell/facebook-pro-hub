@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook Pro Hub Admin</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+    <h1>Facebook Pro Hub Admin</h1>
+    <p>Manage Listings</p>
+</header>
+
+<div class="card">
+
+<h2>Add New Listing</h2>
+
+<input id="listingNumber" type="text" placeholder="Listing Number"><br><br>
+
+<input id="country" type="text" placeholder="Country"><br><br>
+
+<input id="year" type="text" placeholder="Registration Year"><br><br>
+
+<input id="price" type="text" placeholder="Price"><br><br>
+
+<label>Select Image</label><br>
+
+<input
+    id="listingImage"
+    type="file"
+    accept="image/*"
+><br><br>
+
+<img
+    id="imagePreview"
+    src=""
+    style="
+        width:200px;
+        display:none;
+        margin-top:15px;
+        border-radius:10px;
+    ">
+
+<br><br>
+
+<button id="addButton" class="button">
+    Add Listing
+</button><hr>
+
+<h2>Current Listings</h2>
+
+<table id="listingTable">
+
+    <thead>
+
+        <tr>
+
+            <th>Listing</th>
+
+            <th>Country</th>
+
+            <th>Year</th>
+
+            <th>Price</th>
+
+            <th>Status</th>
+
+            <th>Action</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody id="listingBody">
+
+    </tbody>
+
+</table>s
+
+</div>
+<script src="admin.js"></script>
+</body>
+</html>
